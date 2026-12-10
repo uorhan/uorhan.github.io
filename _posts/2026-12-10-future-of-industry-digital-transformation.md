@@ -1,0 +1,37 @@
+---
+layout: post
+title: "The Future of Industry and Digital Transformation: A Necessity or a Way Forward?"
+date: 2026-12-10
+categories: BLOG
+tags: BLOG
+excerpt: "A policy reflection on why manufacturers in EU supply chains need in-house or shared digital expertise, and how Turkey's occupational health and safety model could show the way."
+---
+<img src="/images/projects/DigitalTransformation.jpg" width="100%"><br>
+
+Access to the EU market is increasingly tied to one capability for manufacturers: managing data reliably. Where a product comes from, how it was made, how much emission it caused, and how secure its digital components are. Regulations such as the AI Act, the Cyber Resilience Act, the Digital Product Passport (being introduced in phases by product group), and the Carbon Border Adjustment Mechanism (CBAM) are accelerating this shift, each with a different scope and addressee. Some of them bind the EU importer or the company placing the product on the market directly. In the end, however, it is the manufacturer that is expected to produce the required data. The common message is clear: making a quality product is no longer enough; manufacturers must also be able to manage data on their products and production processes systematically.
+
+The proposal in this post is aimed at manufacturers that are part of EU supply chains. This includes not only direct exporters but also the suppliers that provide parts and raw materials to them, because data requests travel down the supply chain.
+
+### A Model Worth Following: Occupational Health and Safety
+
+In looking for an institutional answer to this need, Turkey's experience with Occupational Health and Safety (OHS) can serve as a guide. The two fields are of course not the same. OHS directly protects human life, and it is a profession whose duties, authority and certification are defined by law. In IT, the issues are data, compliance and efficiency, and there is not yet a single, comprehensive definition of expertise in this field. Still, the value of the analogy lies not in the subject but in the structure. Although the effectiveness of OHS practices varies from company to company, the model has two features that shed light on this proposal. It scales obligations according to a company's size and risk level, and it allows small businesses to obtain services through joint health and safety units (OSGBs). Let us not forget that in its early years, the OHS specialist was also seen by many companies as an unnecessary cost.
+
+A similar tiered structure can be built in IT. Large companies can set up their own digital transformation teams. Medium-sized companies can proceed with a dedicated in-house lead or with support from a shared unit. Small companies can obtain this service from accredited shared IT units. These units should not merely provide consultancy. They should monitor companies on an ongoing basis and offer shared technical services such as cybersecurity monitoring and backup. Outsourcing the service, however, should not relieve a company of responsibility for its own data and systems. Data ownership, access rights and confidentiality should be secured through contracts.
+
+### The Specialist's Role: Foundations First, Then AI
+
+The critical question is this: what will this specialist actually do? Expecting one person to have deep expertise in cybersecurity, data management, industrial automation and artificial intelligence all at once is not realistic. The specialist's role should not be to do every job personally but to coordinate the company's digital capacity. Work should start from the foundations: keeping production, quality, inventory and supply data organized and traceable; ensuring data integrity between enterprise resource planning and production systems; and securing cybersecurity. In manufacturing, cybersecurity cannot be limited to office computers. The infrastructure that runs the production line, such as PLCs and SCADA systems, must be protected as well. Artificial intelligence should be the next layer built on top of this infrastructure, because building an AI application without solid data is like building a house without a foundation.
+
+### A New Career Path for Young People
+
+One of the most important pillars of this transformation is our students. Recently, we have observed a marked loss of motivation among young people studying IT and artificial intelligence, driven by the fear that AI will shrink employment in the sector. The proposed regulation can make the demand for these specialists in manufacturing permanent and predictable, offering young people a concrete career path.
+
+A fair objection may arise here: should demand be created by law? In my view, what this regulation brings about is not artificial employment. It makes visible a need that already exists but keeps being postponed. There is, however, a serious risk. If the obligation is poorly designed, a company may hire an engineer on a low salary just to meet the requirement on paper, and that person may end up spending their time fixing printers. Such a practice would neither offer young people a career nor add value to the company. The way to prevent this is to clearly define the job description and the required competencies, and to assess companies' digital maturity at regular intervals. What should be measured is not whether a specialist is on the payroll but whether digital capacity is actually growing. To be honest, keeping qualified talent in the country also depends on salaries and working conditions. This regulation will not stop brain drain on its own, but it will open a meaningful space for young people at home.
+
+### Mandates Alone Are Not Enough
+
+For this transformation to last, legal obligations must be accompanied by financial incentives. Transition-period employment and social security premium support is one such incentive; support that makes it easier for SMEs to use shared IT units is another. Sharing costs among several companies in shared units will significantly ease the burden on small businesses. The role of universities, meanwhile, should not be limited to offering certificate programs. Applied projects run jointly with industry, internship programs, and capstone projects addressing companies' real problems can become natural parts of this process. Engineering faculties can play a central role in training the people that shared IT units will need. Companies should be given a reasonable transition period, and sanctions should take effect only at the end of it.
+
+### Conclusion: Both a Necessity and a Way Forward
+
+Returning to the question in the title: digital transformation is both a necessity and a way forward. A necessity, because the rules of the international market will not wait for us. A way forward, because this transformation does not have to be a problem each company solves on its own with its own means. We can build an ecosystem in which the state plays a regulatory and supportive role, universities provide knowledge and human resources, and the private sector offers shared IT services. Such an ecosystem can strengthen both the competitiveness of our industry and the future of our young people. Nor do we need to wait for sweeping reforms to take the first step. The model can be piloted in organized industrial zones with high export intensity and expanded based on the results. The pilot's success should be measured not only by the number of people employed but also by progress in data traceability, cybersecurity and compliance capacity.
