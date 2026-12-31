@@ -90,7 +90,7 @@ Senior computer scientist and academic leader with over 20 years of experience i
 ### Reviewer
 * Permanent reviewer for TUBITAK on machine learning and NLP-based commercial R&D projects.
 
-### Sci-Fi Author (Amazon KDP)
-* Author of the **"Artificial World Colony"** series, published globally on Amazon (AWC - The First Journey, AWC - The Blue Collapse, and AWC - The Last Resistance)
+### Sci-Fi Author
+* Author of the **"Artificial World Colony"** science fiction trilogy (I, Autistic; The First Journey; The Last Resistance)
 * Investigating the boundaries of algorithmic storytelling by bridging my technical research with my experience as a Sci-Fi novelist. I aim also to develop metrics to evaluate "machine creativity" and explore whether generative models can construct coherent, long-form narratives that rival human imagination.
 
