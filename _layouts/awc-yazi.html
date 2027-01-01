@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr" data-l="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }}</title>{% if page.disari %}
+<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={{ page.disari }}"></head><body><p><a href="{{ page.disari }}">{{ page.title | escape }}</a></p></body></html>{% else %}
+<meta name="description" content="{{ page.ozet | escape }}"><link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.ozet | escape }}"><meta property="og:url" content="{{ site.url }}{{ page.url }}"><meta property="og:image" content="{{ site.url }}{{ page.gorsel | default: '/awc/kapak.jpg' }}"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Unbounded:wght@400;600&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;color-scheme:light;background:#f4f5f5;color:#12191e;font:18px/1.75 Literata,Georgia,serif;overflow-wrap:break-word}a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid #e09a2f;outline-offset:3px}
+[data-l=tr] [lang=en]:not(button),[data-l=en] [lang=tr]:not(button){display:none}
+header{background:#0b1217;color:#eef1f2;padding:0 max(5vw,18px) clamp(32px,6vw,60px)}nav,.w{max-width:700px;margin:auto}nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;font:400 13px/1.4 Unbounded,sans-serif;padding:10px 0 clamp(28px,6vw,64px)}nav a{padding:13px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.lang{margin-left:auto;display:flex;border:1px solid #ffffff70;border-radius:99px;overflow:hidden}.lang button{all:unset;cursor:pointer;min-width:46px;line-height:42px;text-align:center}.lang button:focus-visible{outline:3px solid #7fb0ff;outline-offset:-4px}.lang [aria-pressed=true]{background:#fff;color:#0b1217}
+h1{font:600 clamp(28px,5vw,46px)/1.14 Unbounded,"Trebuchet MS",sans-serif;margin:0 0 14px;text-wrap:balance}header p{margin:0;font-size:16px;line-height:1.55;color:#c3cdd2}
+main{padding:clamp(34px,6vw,60px) max(5vw,18px)}main p{margin:0 0 1.1em}main img{display:block;max-width:100%;height:auto;margin:0 0 1.4em}main h2,main h3{font:600 clamp(20px,3vw,26px)/1.25 Unbounded,sans-serif;margin:1.6em 0 .6em}blockquote{margin:0 0 1.1em;padding-left:20px;border-left:3px solid #c3a05f;font-style:italic}
+.list{list-style:none;margin:0 auto;padding:0}.list li{padding:22px 0;border-bottom:1px solid #12191e30}.list li:first-child{padding-top:0}.list time{font-size:15px;color:#4d5960}.list a{display:block;font:600 clamp(18px,2.6vw,22px)/1.3 Unbounded,sans-serif;margin:4px 0 8px;text-decoration:none}.list a:hover{text-decoration:underline}.list p{margin:0;font-size:16.5px;line-height:1.55}
+footer{background:#121a20;color:#dfe5e8;padding:36px max(5vw,18px);font-size:16px;line-height:1.6}footer p{margin:0 0 8px}
+</style></head><body>
+{% assign parca = content | split: "<!--en-->" %}{% assign baslik_en = page.title_en | default: page.title %}
+<header><nav><a href="/awc/"><span lang="tr">Yapay Dünya Kolonisi</span><span lang="en">Artificial World Colony</span></a><a href="/awc/blog/">Blog</a><div class="lang" role="group" aria-label="Dil / Language"><button id="b-tr" lang="tr" aria-pressed="true">TR</button><button id="b-en" lang="en" aria-pressed="false">EN</button></div></nav>
+<div class="w"><h1><span lang="tr">{{ page.title }}</span><span lang="en">{{ baslik_en }}</span></h1><p>Umut Orhan, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time></p></div></header>
+<main><article class="w">{% if page.gorsel %}<img src="{{ page.gorsel }}" alt="">{% endif %}{% if parca.size > 1 %}<div lang="tr">{{ parca[0] }}</div><div lang="en">{{ parca[1] }}</div>{% else %}{{ content }}{% endif %}</article></main>
+<footer><div class="w"><p><a href="/awc/#kitaplar"><span lang="tr">Üçleme</span><span lang="en">The trilogy</span></a> · <a href="/awc/#yirmibes"><span lang="tr">Yirmi Beşler</span><span lang="en">The Twenty-Five</span></a> · <a href="/awc/blog/"><span lang="tr">Bütün yazılar</span><span lang="en">All posts</span></a></p><p>© Umut Orhan</p></div></footer>
+<script>{const r=document.documentElement,T={tr:{{ page.title | jsonify }},en:{{ baslik_en | jsonify }}};
+const L=l=>{r.dataset.l=r.lang=l;document.title=T[l];for(const k of['tr','en'])document.getElementById('b-'+k).setAttribute('aria-pressed',k==l);
+for(const t of document.querySelectorAll('time'))t.textContent=new Date(t.dateTime+'T12:00').toLocaleDateString(l=='en'?'en-US':'tr-TR',{day:'numeric',month:'long',year:'numeric'});try{localStorage.awcL=l}catch{}};
+let l=/^tr/i.test(navigator.language||'tr')?'tr':'en';try{l=localStorage.awcL||l}catch{}if(/^#(tr|en)$/.test(location.hash))l=location.hash.slice(1);L(l=='en'?'en':'tr');
+document.getElementById('b-tr').onclick=()=>L('tr');document.getElementById('b-en').onclick=()=>L('en')}</script></body></html>{% endif %}
