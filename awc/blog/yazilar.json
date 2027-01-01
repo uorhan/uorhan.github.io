@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{% assign yazilar = site.pages | where: "awc", "yazi" | sort: "date" | reverse %}[{% for y in yazilar limit: 3 %}["{{ y.date | date: '%Y-%m-%d' }}",{{ y.disari | default: y.url | jsonify }},{{ y.title_en | default: y.title | jsonify }},{{ y.title | jsonify }},{{ y.ozet_en | default: y.ozet | jsonify }},{{ y.ozet | jsonify }}]{% unless forloop.last %},{% endunless %}{% endfor %}]
