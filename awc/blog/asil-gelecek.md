@@ -34,8 +34,6 @@ Serinin evreni, alışıldık anlamda bir uzay macerası değil.
 
 Çürüyen bir Dünya’dan kaçan insanlar, **yapay gezegenlerde** (**Lacivert Küre**, **Turunç Küre** ve **Pamuk Küre**) “kurtuluşu” bulduklarına inanır.
 
-Ama bu dünyalar kurtuluş değildir. Titizlikle tasarlanmış yaşam alanlarıdır, kimilerinin deyişiyle hapishaneler.
-
 Her biri kusursuz dengelenmiş bir ekosistemdir. Yine de içinde yaşayanlar işin özünü yavaş yavaş unutur: neden yaşadıklarını, anılarının ne anlama geldiğini, düşünce özgürlüğünün bir zamanlar nasıl bir his olduğunu.
 
 Bu dünyalarda yapay zekâ düşman değildir.
@@ -115,8 +113,6 @@ As a writer, this is exactly what I explore in the *Artificial World Colony* ser
 The universe of the series isn’t a space adventure in the traditional sense.
 
 Humans, fleeing a decaying Earth, believe they’ve found “salvation” on **artificial planets** (the **Navy Sphere**, **Orange Sphere**, and **Cotton Sphere)**.
-
-But these worlds are not salvation; they’re meticulously engineered habitats, or, as some would say, prisons.
 
 Each one is a perfectly balanced ecosystem, yet the people living within them slowly forget the essentials: why they live, what their memories mean, and what freedom of thought once felt like.
 
