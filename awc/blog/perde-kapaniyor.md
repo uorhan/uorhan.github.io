@@ -8,6 +8,8 @@ ozet: "Çaça ve Selene’ye bir veda, onları baştan beri izleyen okurlara bir
 ozet_en: "A farewell to Chacha and Selene, and a thank-you to the readers who have followed them from the start."
 gorsel: /awc/blog/gorsel/son-direnis-son-okuma.jpg
 ---
+*Ocak 2027 notu: Bu yazı bir yıl öncesine ait. Burada anlatılan sürüm Amazon’da yayımlandı, sonra geri çekildi. Serinin bugünkü durumunu [Bir Üçleme Nasıl Büyüdü?](/awc/blog/bir-ucleme-nasil-buyudu/) yazısında anlattım.*
+
 Merhaba sevgili okurlar,
 
 Bilimkurgu yazmak bazen akademiden daha sıkı bir disiplin ister. Akademik bir makaleyi bitirdiğinizde “sonuç” açık ve kesindir. Ama bir romanı, hele *Yapay Dünya Kolonisi* gibi katmanlı bir üçlemeyi bitirirken o “son noktayı” koymak yalnızca size bağlı değildir. Karakterler susmadan hikâye bitmez.
@@ -26,13 +28,15 @@ Metin şu anda Amazon KDP yolunda. Çok yakında bu büyük sırrı dünyanın g
 
 İlk iki kitabı (*İlk Yolculuk* ve *Mavi Çöküş*) okuyup görüşlerini ya da eleştirilerini benimle veya platformlarda paylaşan sadık okurlarıma serinin son kitabı **Son Direniş** hediyem olacak. Bu yolculuğun başından beri benimleyseniz lütfen bana yazın. Bu finali en çok siz hak ediyorsunuz.
 
-Takipte kalın. Simülasyonun kapıları açılmak üzere.
+Takipte kalın.
 
 Sevgilerimle,
 
 **Umut**
 
 <!--en-->
+
+*Note, January 2027: This post is a year old. The version described here was published on Amazon and later withdrawn. For where the series stands today, see [How a Trilogy Grew](/awc/blog/bir-ucleme-nasil-buyudu/).*
 
 Hello dear readers,
 
@@ -52,7 +56,7 @@ The manuscript is now on its way to Amazon KDP. Very soon, you will be able to d
 
 To my loyal readers who have read the first two books (*The First Journey* and *The Blue Collapse*) and shared their views or critiques with me or on platforms, the final book of the series, **"The Last Resistance"**, will be my gift to you. If you have been with me since the beginning of this journey, please contact me. You deserve this finale the most.
 
-Stay tuned. The doors of the simulation are about to open.
+Stay tuned.
 
 Warm regards,
 
