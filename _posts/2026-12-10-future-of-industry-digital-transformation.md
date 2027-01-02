@@ -4,34 +4,58 @@ title: "The Future of Industry and Digital Transformation: A Necessity or a Way 
 date: 2026-12-10
 categories: BLOG
 tags: BLOG
-excerpt: "A policy reflection on why manufacturers in EU supply chains need in-house or shared digital expertise, and how Turkey's occupational health and safety model could show the way."
+excerpt: "A policy proposal for Turkish industry: a risk-based, shared digital transformation coordinator service, mandatory for high-risk companies and modeled on existing practice in occupational safety and energy management."
 ---
 <img src="/images/projects/DigitalTransformation.jpg" width="100%"><br>
 
-Access to the EU market is increasingly tied to one capability for manufacturers: managing data reliably. Where a product comes from, how it was made, how much emission it caused, and how secure its digital components are. Regulations such as the AI Act, the Cyber Resilience Act, the Digital Product Passport (being introduced in phases by product group), and the Carbon Border Adjustment Mechanism (CBAM) are accelerating this shift, each with a different scope and addressee. Some of them bind the EU importer or the company placing the product on the market directly. In the end, however, it is the manufacturer that is expected to produce the required data. The common message is clear: making a quality product is no longer enough; manufacturers must also be able to manage data on their products and production processes systematically.
+In March 2022, Toyota shut down its 14 plants in Japan for a day. The attack had not targeted Toyota itself but a supplier that made plastic parts for it. That single day cost about 13,000 vehicles in lost production. A company's digital weakness is no longer its own problem alone.
 
-The proposal in this post is aimed at manufacturers that are part of EU supply chains. This includes not only direct exporters but also the suppliers that provide parts and raw materials to them, because data requests travel down the supply chain.
+Turkish manufacturers are links in chains like this one. The European Union, our largest market, now also wants data about the product along with the product itself. Under the Carbon Border Adjustment Mechanism, the sale of certificates for 2026 imports begins on February 1, 2027. The importer in Europe will buy the certificates, but it will ask the manufacturer in Turkey for the emissions data. The Digital Product Passport will follow in stages, by product group.
 
-### A Model Worth Following: Occupational Health and Safety
+### The Tools Are Here, but Who Will Manage Them?
 
-In looking for an institutional answer to this need, Turkey's experience with Occupational Health and Safety (OHS) can serve as a guide. The two fields are of course not the same. OHS directly protects human life, and it is a profession whose duties, authority and certification are defined by law. In IT, the issues are data, compliance and efficiency, and there is not yet a single, comprehensive definition of expertise in this field. Still, the value of the analogy lies not in the subject but in the structure. Although the effectiveness of OHS practices varies from company to company, the model has two features that shed light on this proposal. It scales obligations according to a company's size and risk level, and it allows small businesses to obtain services through joint health and safety units (OSGBs). Let us not forget that in its early years, the OHS specialist was also seen by many companies as an unnecessary cost.
+According to the Turkish Statistical Institute (TurkStat), the share of companies using artificial intelligence rose from 7.5 percent to 14 percent in one year. Yet only 10.8 percent of companies with 10 to 49 employees have an IT specialist on staff. Among those with 250 or more employees, the figure is 73.3 percent. The overall rate has risen only from 13.4 percent to 15.2 percent in two years. The technology is spreading quickly, but most small companies have no specialist of their own to choose it, install it and oversee it.
 
-A similar tiered structure can be built in IT. Large companies can set up their own digital transformation teams. Medium-sized companies can proceed with a dedicated in-house lead or with support from a shared unit. Small companies can obtain this service from accredited shared IT units. These units should not merely provide consultancy. They should monitor companies on an ongoing basis and offer shared technical services such as cybersecurity monitoring and backup. Outsourcing the service, however, should not relieve a company of responsibility for its own data and systems. Data ownership, access rights and confidentiality should be secured through contracts.
+Support programs and consultants do exist. TÜBİTAK TÜSSİDE, a public research institute, trains certified digital transformation consultants through its DDX+ program. KOSGEB, the national SME agency, requires an approved digital maturity report before it subsidizes the interest on a digital transformation loan. In our region, the European Digital Innovation Hub EDIH Anadolu and a model factory are at work. All of these, however, depend on companies applying voluntarily. And once the consultant has delivered the report and left, most companies have no one to put it into practice.
 
-### The Specialist's Role: Foundations First, Then AI
+### The Proposal: A Digital Transformation Coordinator
 
-The critical question is this: what will this specialist actually do? Expecting one person to have deep expertise in cybersecurity, data management, industrial automation and artificial intelligence all at once is not realistic. The specialist's role should not be to do every job personally but to coordinate the company's digital capacity. Work should start from the foundations: keeping production, quality, inventory and supply data organized and traceable; ensuring data integrity between enterprise resource planning and production systems; and securing cybersecurity. In manufacturing, cybersecurity cannot be limited to office computers. The infrastructure that runs the production line, such as PLCs and SCADA systems, must be protected as well. Artificial intelligence should be the next layer built on top of this infrastructure, because building an AI application without solid data is like building a house without a foundation.
+I propose filling this gap with a continuous service. The consultant draws up the roadmap; the coordinator makes it happen.
 
-### A New Career Path for Young People
+Think of the coordinator as a family doctor. The coordinator knows the company, follows it regularly, solves what can be solved, and calls in the right specialist for the rest. Coordinators do not need to know everything, but they do need to know what they do not know. The order of work is also clear: processes and data first, then security, and artificial intelligence last.
 
-One of the most important pillars of this transformation is our students. Recently, we have observed a marked loss of motivation among young people studying IT and artificial intelligence, driven by the fear that AI will shrink employment in the sector. The proposed regulation can make the demand for these specialists in manufacturing permanent and predictable, offering young people a concrete career path.
+Companies that carry certain risks should be required to obtain this service. Three criteria could define the scope:
 
-A fair objection may arise here: should demand be created by law? In my view, what this regulation brings about is not artificial employment. It makes visible a need that already exists but keeps being postponed. There is, however, a serious risk. If the obligation is poorly designed, a company may hire an engineer on a low salary just to meet the requirement on paper, and that person may end up spending their time fixing printers. Such a practice would neither offer young people a career nor add value to the company. The way to prevent this is to clearly define the job description and the required competencies, and to assess companies' digital maturity at regular intervals. What should be measured is not whether a specialist is on the payroll but whether digital capacity is actually growing. To be honest, keeping qualified talent in the country also depends on salaries and working conditions. This regulation will not stop brain drain on its own, but it will open a meaningful space for young people at home.
+- whether the company exports to the EU or is part of an EU supply chain,
+- the size of the company,
+- the digital risk carried by its production and the data it processes.
 
-### Mandates Alone Are Not Enough
+Such an obligation would not be new to Turkey. In occupational health and safety, companies must obtain expert services according to their hazard class and number of employees. In energy, industrial companies that consume 1,000 tonnes of oil equivalent or more a year appoint an energy manager. In organized industrial zones, energy management units are set up to serve the companies below that threshold. In other words, energy policy already works this way: an expert for the large, a shared unit for the small.
 
-For this transformation to last, legal obligations must be accompanied by financial incentives. Transition-period employment and social security premium support is one such incentive; support that makes it easier for SMEs to use shared IT units is another. Sharing costs among several companies in shared units will significantly ease the burden on small businesses. The role of universities, meanwhile, should not be limited to offering certificate programs. Applied projects run jointly with industry, internship programs, and capstone projects addressing companies' real problems can become natural parts of this process. Engineering faculties can play a central role in training the people that shared IT units will need. Companies should be given a reasonable transition period, and sanctions should take effect only at the end of it.
+Cybersecurity is moving in the same direction. The draft Cyber Resilience Regulation, which Turkey's Cybersecurity Directorate opened for public consultation in November 2026, would require designated organizations to set up cyber incident response teams. But cybersecurity is only part of the issue. Who will help a small manufacturer manage its data, compliance and security together? That question remains open.
 
-### Conclusion: Both a Necessity and a Way Forward
+The individual parts of this proposal are not new. We have certified consultants, some organized industrial zones are building shared digital infrastructure, and others have pointed out the parallel between occupational safety experts and cybersecurity. What I propose is not a new profession but a new service system: a digital transformation service that is based on risk, continuous, shared among small companies, and mandatory where the risk is high. To the best of my knowledge, no earlier proposal has brought all of these together.
 
-Returning to the question in the title: digital transformation is both a necessity and a way forward. A necessity, because the rules of the international market will not wait for us. A way forward, because this transformation does not have to be a problem each company solves on its own with its own means. We can build an ecosystem in which the state plays a regulatory and supportive role, universities provide knowledge and human resources, and the private sector offers shared IT services. Such an ecosystem can strengthen both the competitiveness of our industry and the future of our young people. Nor do we need to wait for sweeping reforms to take the first step. The model can be piloted in organized industrial zones with high export intensity and expanded based on the results. The pilot's success should be measured not only by the number of people employed but also by progress in data traceability, cybersecurity and compliance capacity.
+### The Economic Model: Shared Experts, Shared Costs
+
+It is not realistic to expect every small or medium-sized company to employ a full-time expert. The obligation should therefore be tiered:
+
+- **Large companies** set up their own teams.
+- **Medium-sized companies** work with an in-house lead or with support from a shared unit.
+- **Small companies** share a coordinator with their neighbors in the same organized industrial zone.
+
+Shared Digital Transformation Units, set up in organized industrial zones, could make this possible. They could also provide services such as cybersecurity monitoring and backup jointly. For software, open-source options should be considered first. Open source is not free of cost, since installation and maintenance take work, but it reduces the risk of depending on a single vendor. Older machines need not be scrapped either; most can be connected to the system with suitable sensors.
+
+During the transition period, the state could cover part of the cost through existing support programs.
+
+### The Institutional Model: One Door to Knock On
+
+Technoparks could carry this system. Today's model relies largely on faculty members founding companies, and the result is a set of small, scattered firms. Instead, faculty members could be assigned to industry for fixed periods within an institutional framework. A company would knock on a single door and reach an expert in whatever field its problem belongs to. New graduates would also develop in this structure, working alongside experienced experts.
+
+Two rules should be set from the start. First, those who recommend the service, those who sell it and those who audit it must be separate, and coordinators must not earn commissions on software sales. Second, success should be measured not by the number of certificates issued but by the problems solved in the company. Otherwise, the obligation will only produce engineers who are hired on low salaries and spend their days fixing printers.
+
+### The First Step: Adana and Mersin
+
+There is no need to wait for a sweeping reform. Chambers of industry, organized industrial zones, universities, technoparks and the development agency can launch a pilot in our region. The success criteria and the decision date should be announced at the outset, because pilots without a clear end are forgotten. If the pilot meets its targets, the service should become mandatory, starting with high-risk companies.
+
+To return to the question in the title, digital transformation is both a necessity and a way forward. Not every company has to develop its own artificial intelligence or employ a full-time expert. But every company should have access to qualified expertise.
